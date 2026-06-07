@@ -1,0 +1,22 @@
+[
+  {
+    "sku": "SKU-1001",
+    "qty": 10,
+    "unit_price": 76.00
+  },
+  {
+    "sku": "SKU-1002",
+    "qty": 4,
+    "unit_price": 230.00
+  },
+  {
+    "sku": "SKU-1003",
+    "qty": 2,
+    "unit_price": 399.00
+  },
+  {
+    "sku": "SKU-9999",
+    "qty": 1,
+    "unit_price": 49.99
+  }
+]
